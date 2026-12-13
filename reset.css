@@ -1,0 +1,95 @@
+/* ==========================================================================
+   CSS Reset Moderne - ARCHITECT-01
+   ========================================================================== */
+
+/* 1. Box-sizing universel */
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+/* 2. Suppression des marges et paddings par défaut */
+html, body, h1, h2, h3, h4, h5, h6, p, figure, blockquote, dl, dd, ul, ol {
+  margin: 0;
+  padding: 0;
+}
+
+/* 3. Comportement global du document */
+html {
+  scroll-behavior: smooth;
+  -webkit-text-size-adjust: 100%;
+}
+
+/* 4. Typographie et hauteur minimale du corps */
+body {
+  min-height: 100vh;
+  line-height: 1.5;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+  text-rendering: optimizeLegibility;
+  overflow-x: hidden;
+}
+
+/* 5. Listes sans puces quand une classe est présente */
+ul, ol {
+  list-style: none;
+}
+
+/* 6. Médias responsives */
+img, picture, svg, video, canvas {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+/* 7. Héritage de la police pour les éléments de formulaire */
+input, button, textarea, select {
+  font: inherit;
+  color: inherit;
+  max-width: 100%;
+}
+
+/* 8. Nettoyage de base des liens et boutons */
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button {
+  background: none;
+  border: none;
+  cursor: pointer;
+}
+
+/* 9. Fieldset sans bordure par défaut */
+fieldset {
+  border: 0;
+  padding: 0;
+  margin: 0;
+}
+
+/* 10. Accessibilité : focus visible clavier */
+:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 2px;
+}
+
+:focus:not(:focus-visible) {
+  outline: none;
+}
+
+/* 11. Éviter le zoom automatique iOS sur les inputs */
+@media (max-width: 768px) {
+  input, select, textarea {
+    font-size: 16px;
+  }
+}
+
+/* 13. Réduction des animations si demandée */
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

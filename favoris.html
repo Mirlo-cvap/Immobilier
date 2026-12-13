@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>immo-vide — Mes favoris</title>
+  <meta name="description" content="immo-vide : vente et location de maisons, villas et appartements en Côte d'Ivoire.">
+  <meta name="color-scheme" content="light dark">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230d6b46'/%3E%3Cpath d='M7 16 16 8l9 8v9H7z' fill='%23fff'/%3E%3C/svg%3E">
+  <script>(function(){var t;try{t=localStorage.getItem('immo-vide-theme')}catch(e){}document.documentElement.dataset.theme=t||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light')})()</script>
+  <link rel="stylesheet" href="reset.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <a href="index.html" class="logo">immo-vide</a>
+    <form class="search" role="search" id="search-form">
+      <label for="search-input" class="visually-hidden">Rechercher une maison</label>
+      <input type="search" id="search-input" name="q" placeholder="Ville, quartier..." autocomplete="off">
+      <button type="submit" aria-label="Lancer la recherche">Rechercher</button>
+    </form>
+    <button id="theme-toggle" class="theme-toggle" type="button" aria-label="Changer de thème"></button>
+    <button id="hamburger" class="hamburger" type="button" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="menu">
+      <span class="bar"></span>
+      <span class="bar"></span>
+      <span class="bar"></span>
+    </button>
+    <nav id="menu" class="menu" aria-label="Navigation principale">
+      <ul>
+        <li><a href="index.html">Accueil</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="favoris.html">Favoris</a></li>
+        <li><a href="a-propos.html">À propos</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="page-favoris">
+    <h1>Mes maisons favorites</h1>
+    <p class="intro-text">
+      Retrouvez ici toutes les maisons que vous avez ajoutées à vos favoris.
+      Cliquez sur « Favori » sur une maison pour l'ajouter ou la retirer.
+    </p>
+
+    <p id="aucun-favori" class="aucun-favori">
+      Vous n'avez encore aucun favori. Parcourez nos maisons et cliquez sur « Favori »
+      pour les sauvegarder ici.
+    </p>
+
+    <div class="cards" id="cards-favoris"></div>
+  </main>
+
+  <footer>
+    <div class="footer-content">
+      <div class="footer-col">
+        <h3>immo-vide</h3>
+        <p>Votre partenaire immobilier en Côte d'Ivoire pour la vente et la location de maisons, villas et appartements.</p>
+      </div>
+      <div class="footer-col">
+        <h3>Navigation</h3>
+        <ul>
+          <li><a href="index.html">Accueil</a></li>
+          <li><a href="favoris.html">Favoris</a></li>
+          <li><a href="a-propos.html">À propos</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h3>Mentions légales</h3>
+        <ul>
+          <li><a href="mentions-legales.html#editeur">Éditeur du site</a></li>
+          <li><a href="mentions-legales.html#hebergement">Hébergement</a></li>
+          <li><a href="mentions-legales.html#donnees">Données personnelles</a></li>
+          <li><a href="mentions-legales.html#cookies">Cookies</a></li>
+          <li><a href="mentions-legales.html#propriete">Propriété intellectuelle</a></li>
+          <li><a href="mentions-legales.html#responsabilite">Responsabilité</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 <strong>immo-vide</strong> — Tous droits réservés.</p>
+      <p>Site créé par <strong>ARCHITECT-01</strong>.</p>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

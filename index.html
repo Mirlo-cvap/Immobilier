@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>immo-vide — Accueil</title>
+  <meta name="description" content="immo-vide : vente et location de maisons, villas et appartements en Côte d'Ivoire.">
+  <meta name="color-scheme" content="light dark">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230d6b46'/%3E%3Cpath d='M7 16 16 8l9 8v9H7z' fill='%23fff'/%3E%3C/svg%3E">
+  <script>(function(){var t;try{t=localStorage.getItem('immo-vide-theme')}catch(e){}document.documentElement.dataset.theme=t||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light')})()</script>
+  <link rel="stylesheet" href="reset.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <a href="index.html" class="logo">immo-vide</a>
+
+    <form class="search" role="search" id="search-form">
+      <label for="search-input" class="visually-hidden">Rechercher une maison</label>
+      <input type="search" id="search-input" name="q" placeholder="Ville, quartier..." autocomplete="off">
+      <button type="submit" aria-label="Lancer la recherche">Rechercher</button>
+    </form>
+
+    <button id="theme-toggle" class="theme-toggle" type="button" aria-label="Changer de thème"></button>
+    <button id="hamburger" class="hamburger" type="button" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="menu">
+      <span class="bar"></span>
+      <span class="bar"></span>
+      <span class="bar"></span>
+    </button>
+
+    <nav id="menu" class="menu" aria-label="Navigation principale">
+      <ul>
+        <li><a href="index.html">Accueil</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="favoris.html">Favoris</a></li>
+        <li><a href="a-propos.html">À propos</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+  <section class="intro">
+    <h1>Vente &amp; Location de maisons en Côte d'Ivoire</h1>
+    <p>
+      Trouvez la maison de vos rêves à Abidjan, Yamoussoukro, Bouaké, San-Pédro
+      et partout ailleurs. Des villas modernes, des appartements spacieux et des
+      terrains viabilisés, à la vente comme à la location.
+    </p>
+    <p class="cta-owner">
+      Vous souhaitez <strong>vendre</strong> ou <strong>mettre en location</strong> votre maison ?
+      <a href="contact.html" class="cta-link">Contactez-nous dès maintenant</a> pour publier votre annonce.
+    </p>
+  </section>
+
+  <section class="listing">
+    <h2>Nos maisons disponibles</h2>
+    <p id="no-result" class="no-result" hidden>Aucune maison ne correspond à votre recherche.</p>
+    <div class="cards" id="cards">
+
+      <article class="card" data-ville="Cocody Abidjan">
+        <img loading="lazy" width="640" height="480" src="images/villa (1).webp" alt="Villa moderne à Cocody">
+        <h3>Cocody, Abidjan</h3>
+        <p class="price">250 000 000 FCFA</p>
+        <p class="surface">350 m²</p>
+        <div class="actions">
+          <button class="btn-fav" type="button" aria-pressed="false">♡ Favori</button>
+          <a href="contact.html?bien=maison-1&ville=Cocody" class="btn-contact">Contacter</a>
+        </div>
+      </article>
+
+      <article class="card" data-ville="Riviera Abidjan">
+        <img loading="lazy" width="640" height="480" src="images/duplex (1).webp" alt="Duplex à Riviera">
+        <h3>Riviera, Abidjan</h3>
+        <p class="price">180 000 000 FCFA</p>
+        <p class="surface">280 m²</p>
+        <div class="actions">
+          <button class="btn-fav" type="button" aria-pressed="false">♡ Favori</button>
+          <a href="contact.html?bien=maison-2&ville=Riviera" class="btn-contact">Contacter</a>
+        </div>
+      </article>
+
+      <article class="card" data-ville="Marcory Abidjan">
+        <img loading="lazy" width="640" height="480" src="images/villa p.webp" alt="Villa avec piscine à Marcory">
+        <h3>Marcory, Abidjan</h3>
+        <p class="price">300 000 000 FCFA</p>
+        <p class="surface">400 m²</p>
+        <div class="actions">
+          <button class="btn-fav" type="button" aria-pressed="false">♡ Favori</button>
+          <a href="contact.html?bien=maison-3&ville=Marcory" class="btn-contact">Contacter</a>
+        </div>
+      </article>
+
+      <article class="card" data-ville="Plateau Abidjan">
+        <img loading="lazy" width="640" height="480" src="images/app.webp" alt="Appartement à Plateau">
+        <h3>Plateau, Abidjan</h3>
+        <p class="price">120 000 000 FCFA</p>
+        <p class="surface">120 m²</p>
+        <div class="actions">
+          <button class="btn-fav" type="button" aria-pressed="false">♡ Favori</button>
+          <a href="contact.html?bien=maison-4&ville=Plateau" class="btn-contact">Contacter</a>
+        </div>
+      </article>
+
+      <article class="card" data-ville="Yamoussoukro">
+        <img loading="lazy" width="640" height="480" src="images/villa (3).webp" alt="Villa à Yamoussoukro">
+        <h3>Yamoussoukro</h3>
+        <p class="price">95 000 000 FCFA</p>
+        <p class="surface">250 m²</p>
+        <div class="actions">
+          <button class="btn-fav" type="button" aria-pressed="false">♡ Favori</button>
+          <a href="contact.html?bien=maison-5&ville=Yamoussoukro" class="btn-contact">Contacter</a>
+        </div>
+      </article>
+
+      <article class="card" data-ville="Bouake">
+        <img loading="lazy" width="640" height="480" src="images/maisom 1.webp" alt="Maison à Bouaké">
+        <h3>Bouaké</h3>
+        <p class="price">45 000 000 FCFA</p>
+        <p class="surface">180 m²</p>
+        <div class="actions">
+          <button class="btn-fav" type="button" aria-pressed="false">♡ Favori</button>
+          <a href="contact.html?bien=maison-6&ville=Bouake" class="btn-contact">Contacter</a>
+        </div>
+      </article>
+
+      <article class="card" data-ville="San-Pedro">
+        <img loading="lazy" width="640" height="480" src="images/villa (4).webp" alt="Villa à San-Pédro">
+        <h3>San-Pédro</h3>
+        <p class="price">85 000 000 FCFA</p>
+        <p class="surface">220 m²</p>
+        <div class="actions">
+          <button class="btn-fav" type="button" aria-pressed="false">♡ Favori</button>
+          <a href="contact.html?bien=maison-7&ville=San-Pedro" class="btn-contact">Contacter</a>
+        </div>
+      </article>
+
+      <article class="card" data-ville="Korhogo">
+        <img loading="lazy" width="640" height="480" src="images/maison 2.webp" alt="Maison à Korhogo">
+        <h3>Korhogo</h3>
+        <p class="price">38 000 000 FCFA</p>
+        <p class="surface">160 m²</p>
+        <div class="actions">
+          <button class="btn-fav" type="button" aria-pressed="false">♡ Favori</button>
+          <a href="contact.html?bien=maison-8&ville=Korhogo" class="btn-contact">Contacter</a>
+        </div>
+      </article>
+
+      <article class="card" data-ville="Grand-Bassam">
+        <img loading="lazy" width="640" height="480" src="images/villa (5).webp" alt="Villa à Grand-Bassam">
+        <h3>Grand-Bassam</h3>
+        <p class="price">110 000 000 FCFA</p>
+        <p class="surface">300 m²</p>
+        <div class="actions">
+          <button class="btn-fav" type="button" aria-pressed="false">♡ Favori</button>
+          <a href="contact.html?bien=maison-9&ville=Grand-Bassam" class="btn-contact">Contacter</a>
+        </div>
+      </article>
+
+      <article class="card" data-ville="Bingerville">
+        <img loading="lazy" width="640" height="480" src="images/duplex (2).webp" alt="Duplex à Bingerville">
+        <h3>Bingerville</h3>
+        <p class="price">75 000 000 FCFA</p>
+        <p class="surface">200 m²</p>
+        <div class="actions">
+          <button class="btn-fav" type="button" aria-pressed="false">♡ Favori</button>
+          <a href="contact.html?bien=maison-10&ville=Bingerville" class="btn-contact">Contacter</a>
+        </div>
+      </article>
+
+      <article class="card" data-ville="Angre Abidjan">
+        <img loading="lazy" width="640" height="480" src="images/villa (6).webp" alt="Villa à Angré">
+        <h3>Angré, Abidjan</h3>
+        <p class="price">150 000 000 FCFA</p>
+        <p class="surface">270 m²</p>
+        <div class="actions">
+          <button class="btn-fav" type="button" aria-pressed="false">♡ Favori</button>
+          <a href="contact.html?bien=maison-11&ville=Angre" class="btn-contact">Contacter</a>
+        </div>
+      </article>
+
+      <article class="card" data-ville="Abobo Abidjan">
+        <img loading="lazy" width="640" height="480" src="images/maison 4.webp" alt="Maison à Abobo">
+        <h3>Abobo, Abidjan</h3>
+        <p class="price">55 000 000 FCFA</p>
+        <p class="surface">150 m²</p>
+        <div class="actions">
+          <button class="btn-fav" type="button" aria-pressed="false">♡ Favori</button>
+          <a href="contact.html?bien=maison-12&ville=Abobo" class="btn-contact">Contacter</a>
+        </div>
+      </article>
+
+      <article class="card" data-ville="Adjame Abidjan">
+        <img loading="lazy" width="640" height="480" src="images/villa (7).webp" alt="Villa à Adjamé">
+        <h3>Adjamé, Abidjan</h3>
+        <p class="price">65 000 000 FCFA</p>
+        <p class="surface">170 m²</p>
+        <div class="actions">
+          <button class="btn-fav" type="button" aria-pressed="false">♡ Favori</button>
+          <a href="contact.html?bien=maison-13&ville=Adjamé" class="btn-contact">Contacter</a>
+        </div>
+      </article>
+
+      <article class="card" data-ville="Treichville Abidjan">
+        <img loading="lazy" width="640" height="480" src="images/maison 4.webp" alt="Maison à Treichville">
+        <h3>Treichville, Abidjan</h3>
+        <p class="price">70 000 000 FCFA</p>
+        <p class="surface">140 m²</p>
+        <div class="actions">
+          <button class="btn-fav" type="button" aria-pressed="false">♡ Favori</button>
+          <a href="contact.html?bien=maison-14&ville=Treichville" class="btn-contact">Contacter</a>
+        </div>
+      </article>
+
+      <article class="card" data-ville="Koumassi Abidjan">
+        <img loading="lazy" width="640" height="480" src="images/villa (8).webp" alt="Villa à Koumassi">
+        <h3>Koumassi, Abidjan</h3>
+        <p class="price">60 000 000 FCFA</p>
+        <p class="surface">160 m²</p>
+        <div class="actions">
+          <button class="btn-fav" type="button" aria-pressed="false">♡ Favori</button>
+          <a href="contact.html?bien=maison-15&ville=Koumassi" class="btn-contact">Contacter</a>
+        </div>
+      </article>
+
+      <article class="card" data-ville="Port-Bouet Abidjan">
+        <img loading="lazy" width="640" height="480" src="images/maison 5.webp" alt="Maison à Port-Bouët">
+        <h3>Port-Bouët, Abidjan</h3>
+        <p class="price">80 000 000 FCFA</p>
+        <p class="surface">190 m²</p>
+        <div class="actions">
+          <button class="btn-fav" type="button" aria-pressed="false">♡ Favori</button>
+          <a href="contact.html?bien=maison-16&ville=Port-Bouet" class="btn-contact">Contacter</a>
+        </div>
+      </article>
+
+      <article class="card" data-ville="Anyama Abidjan">
+        <img loading="lazy" width="640" height="480" src="images/villa (9).webp" alt="Villa à Anyama">
+        <h3>Anyama, Abidjan</h3>
+        <p class="price">50 000 000 FCFA</p>
+        <p class="surface">210 m²</p>
+        <div class="actions">
+          <button class="btn-fav" type="button" aria-pressed="false">♡ Favori</button>
+          <a href="contact.html?bien=maison-17&ville=Anyama" class="btn-contact">Contacter</a>
+        </div>
+      </article>
+
+      <article class="card" data-ville="Man">
+        <img loading="lazy" width="640" height="480" src="images/maison 6.webp" alt="Maison à Man">
+        <h3>Man</h3>
+        <p class="price">42 000 000 FCFA</p>
+        <p class="surface">175 m²</p>
+        <div class="actions">
+          <button class="btn-fav" type="button" aria-pressed="false">♡ Favori</button>
+          <a href="contact.html?bien=maison-18&ville=Man" class="btn-contact">Contacter</a>
+        </div>
+      </article>
+
+      <article class="card" data-ville="Daloa">
+        <img loading="lazy" width="640" height="480" src="images/villa (2).webp" alt="Villa à Daloa">
+        <h3>Daloa</h3>
+        <p class="price">48 000 000 FCFA</p>
+        <p class="surface">185 m²</p>
+        <div class="actions">
+          <button class="btn-fav" type="button" aria-pressed="false">♡ Favori</button>
+          <a href="contact.html?bien=maison-19&ville=Daloa" class="btn-contact">Contacter</a>
+        </div>
+      </article>
+
+      <article class="card" data-ville="Abengourou">
+        <img loading="lazy" width="640" height="480" src="images/maison 7.webp" alt="Maison à Abengourou">
+        <h3>Abengourou</h3>
+        <p class="price">40 000 000 FCFA</p>
+        <p class="surface">165 m²</p>
+        <div class="actions">
+          <button class="btn-fav" type="button" aria-pressed="false">♡ Favori</button>
+          <a href="contact.html?bien=maison-20&ville=Abengourou" class="btn-contact">Contacter</a>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+  <section class="conclusion">
+    <h2>Votre prochaine maison vous attend</h2>
+    <p>
+      Chez <strong>immo-vide</strong>, nous croyons que chaque famille mérite un toit
+      qui lui ressemble. Que vous soyez à Abidjan, Bouaké, Yamoussoukro ou ailleurs
+      en Côte d'Ivoire, notre équipe vous accompagne dans la vente, la location et
+      l'achat de votre futur bien immobilier.
+      <a href="contact.html">Parlons de votre projet dès aujourd'hui.</a>
+    </p>
+  </section>
+
+  </main>
+
+  <footer>
+    <div class="footer-content">
+      <div class="footer-col">
+        <h3>immo-vide</h3>
+        <p>
+          Votre partenaire immobilier en Côte d'Ivoire pour la vente
+          et la location de maisons, villas et appartements.
+        </p>
+      </div>
+      <div class="footer-col">
+        <h3>Navigation</h3>
+        <ul>
+          <li><a href="index.html">Accueil</a></li>
+          <li><a href="favoris.html">Favoris</a></li>
+          <li><a href="a-propos.html">À propos</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h3>Mentions légales</h3>
+        <ul>
+          <li><a href="mentions-legales.html#editeur">Éditeur du site</a></li>
+          <li><a href="mentions-legales.html#hebergement">Hébergement</a></li>
+          <li><a href="mentions-legales.html#donnees">Données personnelles</a></li>
+          <li><a href="mentions-legales.html#cookies">Cookies</a></li>
+          <li><a href="mentions-legales.html#propriete">Propriété intellectuelle</a></li>
+          <li><a href="mentions-legales.html#responsabilite">Responsabilité</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 <strong>immo-vide</strong> — Tous droits réservés.</p>
+      <p>Site créé par <strong>ARCHITECT-01</strong>.</p>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

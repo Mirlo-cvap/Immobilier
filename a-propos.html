@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>immo-vide — À propos</title>
+  <meta name="description" content="immo-vide : vente et location de maisons, villas et appartements en Côte d'Ivoire.">
+  <meta name="color-scheme" content="light dark">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230d6b46'/%3E%3Cpath d='M7 16 16 8l9 8v9H7z' fill='%23fff'/%3E%3C/svg%3E">
+  <script>(function(){var t;try{t=localStorage.getItem('immo-vide-theme')}catch(e){}document.documentElement.dataset.theme=t||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light')})()</script>
+  <link rel="stylesheet" href="reset.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <a href="index.html" class="logo">immo-vide</a>
+    <form class="search" role="search" id="search-form">
+      <label for="search-input" class="visually-hidden">Rechercher une maison</label>
+      <input type="search" id="search-input" name="q" placeholder="Ville, quartier..." autocomplete="off">
+      <button type="submit" aria-label="Lancer la recherche">Rechercher</button>
+    </form>
+    <button id="theme-toggle" class="theme-toggle" type="button" aria-label="Changer de thème"></button>
+    <button id="hamburger" class="hamburger" type="button" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="menu">
+      <span class="bar"></span>
+      <span class="bar"></span>
+      <span class="bar"></span>
+    </button>
+    <nav id="menu" class="menu" aria-label="Navigation principale">
+      <ul>
+        <li><a href="index.html">Accueil</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="favoris.html">Favoris</a></li>
+        <li><a href="a-propos.html">À propos</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="page-apropos">
+    <h1>À propos de immo-vide</h1>
+
+    <section class="bloc">
+      <h2>Notre mission</h2>
+      <p>
+        <strong>immo-vide</strong> est né d'une idée simple : rendre la recherche
+        immobilière en Côte d'Ivoire plus claire, plus rapide et plus humaine.
+        Nous mettons en relation les familles, les investisseurs et les propriétaires
+        autour d'un seul objectif : trouver le bon toit, au bon endroit, au bon prix.
+      </p>
+    </section>
+
+    <section class="bloc">
+      <h2>Notre histoire</h2>
+      <p>
+        Fondé en 2024 à Abidjan, immo-vide a débuté comme un petit projet
+        entre passionnés d'immobilier et de technologie. Aujourd'hui, nous couvrons
+        plus de 15 villes de Côte d'Ivoire, dont Abidjan, Yamoussoukro, Bouaké,
+        San-Pédro, Korhogo et Grand-Bassam.
+      </p>
+    </section>
+
+    <section class="bloc">
+      <h2>Nos valeurs</h2>
+      <ul class="valeurs">
+        <li><strong>Transparence</strong> — Des prix affichés clairement, sans frais cachés.</li>
+        <li><strong>Confiance</strong> — Chaque annonce est vérifiée avant publication.</li>
+        <li><strong>Proximité</strong> — Une équipe locale qui connaît le terrain.</li>
+        <li><strong>Rapidité</strong> — Une réponse sous 24h à toutes vos demandes.</li>
+      </ul>
+    </section>
+
+    <section class="bloc">
+      <h2>Nos chiffres</h2>
+      <div class="stats">
+        <div class="stat">
+          <span class="stat-number">+250</span>
+          <span class="stat-label">Maisons disponibles</span>
+        </div>
+        <div class="stat">
+          <span class="stat-number">+1 200</span>
+          <span class="stat-label">Clients satisfaits</span>
+        </div>
+        <div class="stat">
+          <span class="stat-number">15</span>
+          <span class="stat-label">Villes couvertes</span>
+        </div>
+        <div class="stat">
+          <span class="stat-number">24h</span>
+          <span class="stat-label">Délai de réponse</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="bloc">
+      <h2>Notre équipe</h2>
+      <p>
+        Derrière immo-vide, il y a une équipe passionnée : des agents immobiliers
+        de terrain, des développeurs et des spécialistes du service client.
+        Ensemble, nous travaillons chaque jour pour vous offrir la meilleure
+        expérience possible.
+      </p>
+    </section>
+
+    <p class="cta-final">
+      Envie de travailler avec nous ?
+      <a href="contact.html">Contactez notre équipe</a> dès aujourd'hui.
+    </p>
+  </main>
+
+  <footer>
+    <div class="footer-content">
+      <div class="footer-col">
+        <h3>immo-vide</h3>
+        <p>Votre partenaire immobilier en Côte d'Ivoire pour la vente et la location de maisons, villas et appartements.</p>
+      </div>
+      <div class="footer-col">
+        <h3>Navigation</h3>
+        <ul>
+          <li><a href="index.html">Accueil</a></li>
+          <li><a href="favoris.html">Favoris</a></li>
+          <li><a href="a-propos.html">À propos</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h3>Mentions légales</h3>
+        <ul>
+          <li><a href="mentions-legales.html#editeur">Éditeur du site</a></li>
+          <li><a href="mentions-legales.html#hebergement">Hébergement</a></li>
+          <li><a href="mentions-legales.html#donnees">Données personnelles</a></li>
+          <li><a href="mentions-legales.html#cookies">Cookies</a></li>
+          <li><a href="mentions-legales.html#propriete">Propriété intellectuelle</a></li>
+          <li><a href="mentions-legales.html#responsabilite">Responsabilité</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 <strong>immo-vide</strong> — Tous droits réservés.</p>
+      <p>Site créé par <strong>ARCHITECT-01</strong>.</p>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
